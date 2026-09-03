@@ -85,9 +85,6 @@ The OFV policy is implemented as a fidelity-based proxy for selecting older or l
 
 The Max-Min policy prioritizes eligible pairs according to their minimum fidelity.
 
-### Myopic
-
-A myopic policy is also included in the codebase for comparison with policies that optimize only the immediate decision.
 
 ## Simulation Model
 
